@@ -1,13 +1,14 @@
 ### Erick (iambronnix)
 
-**Kenyan Backend Engineer | Cloud Native Enthusiast**
 
-I am a Mathematics and Computer Science student at JKUAT (Kenya) passionate about building systems from scratch. I write raw code to understand how things work under the hood—from container runtimes and distributed orchestrators to raw TCP network protocols. 
+**Aspiring Site Reliability Engineer | Cloud Native Enthusiast | Go Systems Developer**
 
-- **Currently working on:** A distributed task orchestrator (cloudBorg) and building microservice APIs in Go.
-- **Currently learning:** Kubernetes internals, Distributed Systems, and eBPF.
-- **Looking to collaborate on:** Open-source Go projects, Cloud Native tooling, or anything involving Linux networking.
-- **Ask me about:** Go (Golang), Docker internals, C programming, Microservices, or REST APIs.
+I am a Mathematics and Computer Science student at JKUAT (Kenya) with a deep passion for understanding how systems work from the ground up. I write code to explore the boundaries of infrastructure—from container runtimes and distributed orchestrators to raw TCP network protocols. My goal is to build and operate reliable, automated, and scalable systems.
+
+- **Focus Areas:** Linux internals, Kubernetes, Infrastructure as Code (IaC), and Observability.
+- **Currently Exploring:** Terraform, Ansible, GitHub Actions, Prometheus, and Grafana.
+- **Open to Collaborate on:** Open-source Cloud Native tooling, Go-based automation projects, and Linux networking.
+- **Ask me about:** Go (Golang), Docker internals, C programming, Kubernetes troubleshooting, or REST APIs.
 - **How to reach me:** [erickndeto202@gmail.com](mailto:erickndeto202@gmail.com) or [LinkedIn](https://www.linkedin.com/in/erick-ndeto-a569a2376)
 
 #### Tech Stack & Tools
